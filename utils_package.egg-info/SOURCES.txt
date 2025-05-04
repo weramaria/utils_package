@@ -1,0 +1,11 @@
+LICENSE
+README.md
+setup.py
+my_utils/__init__.py
+my_utils/jsonhelper.py
+my_utils/utils.py
+utils_package.egg-info/PKG-INFO
+utils_package.egg-info/SOURCES.txt
+utils_package.egg-info/dependency_links.txt
+utils_package.egg-info/requires.txt
+utils_package.egg-info/top_level.txt

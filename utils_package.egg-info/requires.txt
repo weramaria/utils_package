@@ -1,0 +1,13 @@
+pandas>=2.1.2
+numpy>=1.26.1
+scipy>=1.11.3
+toml==0.10.2
+tomli==2.0.1
+tomlkit==0.12.3
+json5==0.9.14
+jsonpointer==2.4
+jsonschema==4.19.1
+jsonschema-specifications==2023.7.1
+typing_extensions==4.12.2
+threadpoolctl==3.2.0
+pycountry==24.6.1
